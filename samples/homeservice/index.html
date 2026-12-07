@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>입주청소 · 홈케어 샘플 | 입주청소 · 홈케어 시안</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+body { font-family: Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif; }
+[hidden] { display: none !important; }
+a[aria-disabled="true"] { opacity: .5; cursor: not-allowed; }
+:focus-visible { outline: 3px solid #818cf8; outline-offset: 3px; }
+</style></head>
+<body class="bg-slate-50 text-slate-900 antialiased pb-24 md:pb-0">
+<div class="bg-amber-50 border-b border-amber-200 text-amber-950 px-5 py-3 text-center text-sm"><strong>[맞춤 시안 미리보기]</strong> 가상 업종 샘플이며 실제 고객 납품 사례가 아닙니다.
+<a href="../../index.html" class="underline ml-2">제작 안내 보기</a></div>
+<header class="sticky top-0 z-30 bg-white/95 border-b border-black/5"><div class="max-w-5xl mx-auto px-5 py-4 flex justify-between items-center gap-3">
+<strong>입주청소 · 홈케어 샘플</strong><a href="#quote-calc" class="inline-block rounded-xl px-5 py-3 font-bold text-sm bg-indigo-600 text-white hover:bg-indigo-700 text-center">상담 조건 선택</a></div></header>
+<main>
+<section class="bg-gradient-to-br from-slate-900 to-teal-900 text-white py-16 md:py-24 px-5"><div class="max-w-5xl mx-auto">
+<p class="text-sm mb-5 opacity-80">지역 안내 예시 · 입주청소 · 홈케어</p>
+<h1 class="text-3xl md:text-5xl font-extrabold leading-tight">청소할 공간과 일정,<br>필요한 조건을 정리하세요</h1>
+<p class="mt-6 max-w-xl leading-relaxed opacity-90">공간과 작업 범위를 선택해 견적 상담에 필요한 내용을 준비하세요.</p>
+<div class="flex flex-wrap gap-3 mt-8"><a href="#quote-calc" class="inline-block rounded-xl px-5 py-3 font-bold text-sm bg-indigo-600 text-white hover:bg-indigo-700 text-center">1분 상담 조건 선택하기</a><a href="#contact" class="rounded-xl border border-white/30 px-5 py-3 font-bold text-sm">문의 채널 확인</a></div>
+</div></section>
+<section id="services" class="max-w-5xl mx-auto px-5 py-14"><h2 class="text-2xl font-extrabold mb-3">서비스 상담 항목 예시</h2>
+<p class="text-sm text-slate-600 mb-6">실제 서비스·가격·운영 조건은 상담 시 확인해 주세요.</p>
+<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4"><article class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><p class="text-xs text-indigo-600 mb-3">상담 항목 01</p><h3 class="font-bold">아파트 · 빌라</h3><p class="text-sm text-slate-500 mt-3">제공 여부와 세부 조건은 상담 시 확인해 주세요.</p></article><article class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><p class="text-xs text-indigo-600 mb-3">상담 항목 02</p><h3 class="font-bold">입주 전 청소 상담</h3><p class="text-sm text-slate-500 mt-3">제공 여부와 세부 조건은 상담 시 확인해 주세요.</p></article><article class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><p class="text-xs text-indigo-600 mb-3">상담 항목 03</p><h3 class="font-bold">미정</h3><p class="text-sm text-slate-500 mt-3">제공 여부와 세부 조건은 상담 시 확인해 주세요.</p></article></div></section>
+<section id="quote-calc" class="max-w-3xl mx-auto px-5 py-12">
+<div class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><p class="text-xs font-bold text-indigo-600">SUMMARY &amp; INQUIRY</p>
+<h2 class="text-2xl font-extrabold mt-2 mb-3">1분 상담 조건 선택기</h2>
+<p class="text-sm text-slate-600 mb-6">조건을 고르면 요약이 바뀝니다. 복사하거나 문의 작성창에서 내용을 확인한 뒤 직접 보내주세요.</p>
+<form id="inquiry-form" class="space-y-5">
+<label for="field-0" class="block text-sm font-semibold">청소 공간
+<select id="field-0" data-summary-label="청소 공간" class="mt-2 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900"><option>아파트 · 빌라</option><option>단독주택</option><option>기타 공간</option></select></label><label for="field-1" class="block text-sm font-semibold">작업 범위
+<select id="field-1" data-summary-label="작업 범위" class="mt-2 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900"><option>입주 전 청소 상담</option><option>이사 전후 청소 상담</option><option>부분 청소 상담</option></select></label><label for="field-2" class="block text-sm font-semibold">면적
+<select id="field-2" data-summary-label="면적" class="mt-2 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900"><option>미정</option><option>20평 미만</option><option>20~39평</option><option>40평 이상</option></select></label><label for="field-timing" class="block text-sm font-semibold">희망 일정
+<input id="field-timing" data-summary-label="희망 일정" type="text" autocomplete="off"
+placeholder="예: 다음 주 평일 / 아직 미정" maxlength="200" class="mt-2 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900"></label><label for="field-note" class="block text-sm font-semibold">추가 문의
+<input id="field-note" data-summary-label="추가 문의" type="text" autocomplete="off"
+placeholder="예: 현장 확인 절차 / 방문 전 준비사항" maxlength="200" class="mt-2 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900"></label>
+<button type="submit" class="inline-block rounded-xl px-5 py-3 font-bold text-sm bg-indigo-600 text-white hover:bg-indigo-700 text-center">상담 요약 생성</button>
+</form>
+<label for="summary-output" class="block text-sm font-bold mt-6">문의 요약</label>
+<textarea id="summary-output" readonly rows="9" class="mt-2 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900" aria-label="생성된 문의 요약"></textarea>
+<div class="flex flex-wrap gap-3 mt-4"><button type="button" id="copy-summary" class="inline-block rounded-xl px-5 py-3 font-bold text-sm bg-indigo-600 text-white hover:bg-indigo-700 text-center">요약 복사</button></div>
+<p id="copy-feedback" role="status" aria-live="polite" class="text-sm text-slate-700 mt-3"></p>
+<div id="copy-fallback" hidden class="mt-4 rounded-xl border border-amber-300 bg-amber-50 p-4">
+<label for="fallback-text" class="text-sm font-bold">직접 복사할 내용</label>
+<textarea id="fallback-text" readonly rows="9" class="mt-2 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900"></textarea>
+<button id="select-fallback" type="button" class="mt-2 underline text-sm">전체 내용 선택</button></div>
+<p class="text-xs text-slate-500 mt-4">입력 내용은 이 페이지에서만 처리됩니다. 문자·이메일 작성창을 여는 것으로 접수되지는 않습니다.</p>
+<noscript><p>JavaScript를 켜면 요약 생성·복사를 이용할 수 있습니다. 아래 연락처로 직접 문의해 주세요.</p></noscript>
+</div></section>
+<script>
+(() => {
+  const config = {"heading": "[상담 문의] 입주청소 · 홈케어 샘플", "phone": "", "email": "", "note": "상담 조건 문의입니다. 서비스 제공 여부·가격·예약 가능 시간은 별도 확인 부탁드립니다."};
+  const form = document.getElementById('inquiry-form');
+  const fields = [...form.querySelectorAll('[data-summary-label]')];
+  const output = document.getElementById('summary-output');
+  const feedback = document.getElementById('copy-feedback');
+  const copyButton = document.getElementById('copy-summary');
+  const fallback = document.getElementById('copy-fallback');
+  const fallbackText = document.getElementById('fallback-text');
+  let version = 0;
+
+  function updateSummary() {
+    version += 1;
+    const lines = [config.heading, ...fields.map(field =>
+      `${field.dataset.summaryLabel}: ${field.value.trim() || '미정'}`), config.note];
+    output.value = lines.join('\n');
+    fallbackText.value = output.value;
+    feedback.textContent = '';
+    fallback.hidden = true;
+    const sms = document.getElementById('sms-link');
+    if (sms && config.phone) {
+      // iOS uses &body=; Android and other clients generally use ?body=.
+      const ios = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      sms.href = `sms:${config.phone}${ios ? '&' : '?'}body=${encodeURIComponent(output.value)}`;
+    }
+    const email = document.getElementById('email-link');
+    if (email && config.email) {
+      email.href = `mailto:${config.email}?subject=${encodeURIComponent(config.heading)}&body=${encodeURIComponent(output.value)}`;
+    }
+  }
+
+  form.addEventListener('input', updateSummary);
+  form.addEventListener('change', updateSummary);
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    updateSummary();
+    feedback.textContent = '요약을 생성했습니다. 복사하거나 문의 작성창을 열어주세요.';
+  });
+  copyButton.addEventListener('click', async () => {
+    updateSummary();
+    const copyVersion = version;
+    const text = output.value;
+    copyButton.disabled = true;
+    feedback.textContent = '복사 중입니다…';
+    try {
+      if (!navigator.clipboard || !navigator.clipboard.writeText) throw new Error('Clipboard unavailable');
+      await navigator.clipboard.writeText(text);
+      if (copyVersion === version) feedback.textContent = '복사되었습니다. 문의할 채널에 붙여넣어 주세요.';
+    } catch (error) {
+      if (copyVersion === version) {
+        feedback.textContent = '자동 복사를 하지 못했습니다. 아래 내용을 선택해 직접 복사해 주세요.';
+        fallback.hidden = false;
+        fallbackText.value = text;
+        fallbackText.focus();
+        fallbackText.select();
+        fallbackText.setSelectionRange(0, text.length);
+      }
+    } finally {
+      copyButton.disabled = false;
+    }
+  });
+  document.getElementById('select-fallback').addEventListener('click', () => {
+    fallbackText.focus();
+    fallbackText.select();
+    fallbackText.setSelectionRange(0, fallbackText.value.length);
+  });
+  updateSummary();
+})();
+</script>
+
+<section class="max-w-5xl mx-auto px-5 py-12"><h2 class="text-2xl font-extrabold mb-6">상담 전 확인할 내용</h2>
+<div class="grid md:grid-cols-3 gap-4">
+<article class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><h3 class="font-bold mb-3">서비스 범위</h3><p class="text-sm text-slate-600">원하는 내용과 현장·방문 조건을 전달하고 제공 가능한 범위를 확인하세요.</p></article>
+<article class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><h3 class="font-bold mb-3">가격과 진행 조건</h3><p class="text-sm text-slate-600">확인되지 않은 가격은 표시하지 않습니다. 비용·포함 항목·변경 조건을 상담에서 확인하세요.</p></article>
+<article class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><h3 class="font-bold mb-3">일정과 절차</h3><p class="text-sm text-slate-600">선택한 일정은 희망 조건입니다. 가능 여부와 예약 절차를 업체에 확인하세요.</p></article>
+</div></section>
+<section id="contact" class="max-w-3xl mx-auto px-5 py-12"><div class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><h2 class="text-2xl font-bold mb-4">입주청소 · 홈케어 샘플 문의 채널</h2>
+<p class="text-sm leading-loose">가상 샘플입니다. 실제 업체 연락처는 연결하지 않았습니다.</p>
+<p class="text-xs text-slate-500 mt-4">샘플의 요약 복사 기능을 체험해 보세요.</p>
+<a href="../../index.html#inquiry" class="underline text-sm inline-block mt-6">이 구성으로 웹사이트 제작 문의</a></div></section>
+</main><footer class="border-t border-black/10 px-5 py-8 text-center text-xs text-slate-500">시안의 상담 항목은 예시입니다. 실제 사진·서비스·문의 채널은 확인 후 반영합니다.</footer>
+<div class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-slate-900 p-3 flex gap-3"><a class="inline-block rounded-xl px-5 py-3 font-bold text-sm bg-indigo-600 text-white hover:bg-indigo-700 text-center flex-1" href="#quote-calc">상담 조건 선택</a><a class="inline-block rounded-xl px-5 py-3 font-bold text-sm bg-indigo-600 text-white hover:bg-indigo-700 text-center flex-1" href="#contact">문의 채널 보기</a></div>
+</body></html>

@@ -1,278 +1,138 @@
 <!DOCTYPE html>
-<html lang="ko" class="scroll-smooth">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>집다움 | 주거 · 상업 인테리어 맞춤 시안 미리보기</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-  <style>
-    body { font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif; }
-  </style>
-</head>
-<body class="bg-[#FAF8F5] text-[#1C1917] pb-24 md:pb-0 antialiased">
+<html lang="ko" class="scroll-smooth"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>집다움 | 주거 인테리어 시안</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+body { font-family: Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif; }
+[hidden] { display: none !important; }
+a[aria-disabled="true"] { opacity: .5; cursor: not-allowed; }
+:focus-visible { outline: 3px solid #818cf8; outline-offset: 3px; }
+</style></head>
+<body class="bg-stone-50 text-slate-900 antialiased pb-24 md:pb-0">
+<div class="bg-amber-50 border-b border-amber-200 text-amber-950 px-5 py-3 text-center text-sm"><strong>[맞춤 시안 미리보기]</strong> 업체 미승인 제안용 화면이며 공식 사이트·납품 사례가 아닙니다. 상담 항목과 연락처는 사용 전 업체 확인이 필요합니다.
+<a href="../../index.html" class="underline ml-2">제작 안내 보기</a></div>
+<header class="sticky top-0 z-30 bg-white/95 border-b border-black/5"><div class="max-w-5xl mx-auto px-5 py-4 flex justify-between items-center gap-3">
+<strong>집다움</strong><a href="#quote-calc" class="inline-block rounded-xl px-5 py-3 font-bold text-sm bg-indigo-600 text-white hover:bg-indigo-700 text-center">상담 조건 선택</a></div></header>
+<main>
+<section class="bg-gradient-to-br from-stone-900 to-stone-700 text-white py-16 md:py-24 px-5"><div class="max-w-5xl mx-auto">
+<p class="text-sm mb-5 opacity-80">서울 서초구 · 노원구 · 수도권 · 주거 인테리어</p>
+<h1 class="text-3xl md:text-5xl font-extrabold leading-tight">바꾸고 싶은 주거 공간,<br>상담할 내용을 먼저 정리하세요</h1>
+<p class="mt-6 max-w-xl leading-relaxed opacity-90">공간 종류와 원하는 공사 범위를 선택해 상담 내용을 정리하는 화면입니다.</p>
+<div class="flex flex-wrap gap-3 mt-8"><a href="#quote-calc" class="inline-block rounded-xl px-5 py-3 font-bold text-sm bg-indigo-600 text-white hover:bg-indigo-700 text-center">1분 상담 조건 선택하기</a><a href="#contact" class="rounded-xl border border-white/30 px-5 py-3 font-bold text-sm">문의 채널 확인</a></div>
+</div></section>
+<section id="services" class="max-w-5xl mx-auto px-5 py-14"><h2 class="text-2xl font-extrabold mb-3">서비스 상담 항목 예시</h2>
+<p class="text-sm text-slate-600 mb-6">미승인 상담 항목 예시. 실제 제공 서비스·요금·운영 조건은 업체 확인 후 반영.</p>
+<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4"><article class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><p class="text-xs text-indigo-600 mb-3">상담 항목 01</p><h3 class="font-bold">주거공간 리모델링 상담</h3><p class="text-sm text-slate-500 mt-3">제공 여부와 세부 조건은 상담 시 확인해 주세요.</p></article><article class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><p class="text-xs text-indigo-600 mb-3">상담 항목 02</p><h3 class="font-bold">아파트 공간 구성 상담</h3><p class="text-sm text-slate-500 mt-3">제공 여부와 세부 조건은 상담 시 확인해 주세요.</p></article><article class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><p class="text-xs text-indigo-600 mb-3">상담 항목 03</p><h3 class="font-bold">주방 · 욕실 시공 범위 상담</h3><p class="text-sm text-slate-500 mt-3">제공 여부와 세부 조건은 상담 시 확인해 주세요.</p></article><article class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><p class="text-xs text-indigo-600 mb-3">상담 항목 04</p><h3 class="font-bold">현장 확인 및 견적 절차 문의</h3><p class="text-sm text-slate-500 mt-3">제공 여부와 세부 조건은 상담 시 확인해 주세요.</p></article></div></section>
+<section id="quote-calc" class="max-w-3xl mx-auto px-5 py-12">
+<div class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><p class="text-xs font-bold text-indigo-600">SUMMARY &amp; INQUIRY</p>
+<h2 class="text-2xl font-extrabold mt-2 mb-3">1분 상담 조건 선택기</h2>
+<p class="text-sm text-slate-600 mb-6">조건을 고르면 요약이 바뀝니다. 복사하거나 문의 작성창에서 내용을 확인한 뒤 직접 보내주세요.</p>
+<form id="inquiry-form" class="space-y-5">
+<label for="field-0" class="block text-sm font-semibold">공간 종류
+<select id="field-0" data-summary-label="공간 종류" class="mt-2 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900"><option>아파트</option><option>빌라 · 주택</option><option>기타 주거 공간</option></select></label><label for="field-1" class="block text-sm font-semibold">시공 범위
+<select id="field-1" data-summary-label="시공 범위" class="mt-2 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900"><option>전체 리모델링 상담</option><option>주방 · 욕실 상담</option><option>도배 · 마루 등 부분 상담</option></select></label><label for="field-2" class="block text-sm font-semibold">면적
+<select id="field-2" data-summary-label="면적" class="mt-2 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900"><option>미정</option><option>20평 미만</option><option>20~39평</option><option>40평 이상</option></select></label><label for="field-timing" class="block text-sm font-semibold">희망 일정
+<input id="field-timing" data-summary-label="희망 일정" type="text" autocomplete="off"
+placeholder="예: 다음 주 평일 / 아직 미정" maxlength="200" class="mt-2 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900"></label><label for="field-note" class="block text-sm font-semibold">추가 문의
+<input id="field-note" data-summary-label="추가 문의" type="text" autocomplete="off"
+placeholder="예: 현장 확인 절차 / 방문 전 준비사항" maxlength="200" class="mt-2 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900"></label>
+<button type="submit" class="inline-block rounded-xl px-5 py-3 font-bold text-sm bg-indigo-600 text-white hover:bg-indigo-700 text-center">상담 요약 생성</button>
+</form>
+<label for="summary-output" class="block text-sm font-bold mt-6">문의 요약</label>
+<textarea id="summary-output" readonly rows="9" class="mt-2 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900" aria-label="생성된 문의 요약"></textarea>
+<div class="flex flex-wrap gap-3 mt-4"><button type="button" id="copy-summary" class="inline-block rounded-xl px-5 py-3 font-bold text-sm bg-indigo-600 text-white hover:bg-indigo-700 text-center">요약 복사</button><a id="sms-link" class="inline-block rounded-xl px-5 py-3 font-bold text-sm bg-indigo-600 text-white hover:bg-indigo-700 text-center">선택 내용으로 문자 문의</a></div>
+<p id="copy-feedback" role="status" aria-live="polite" class="text-sm text-slate-700 mt-3"></p>
+<div id="copy-fallback" hidden class="mt-4 rounded-xl border border-amber-300 bg-amber-50 p-4">
+<label for="fallback-text" class="text-sm font-bold">직접 복사할 내용</label>
+<textarea id="fallback-text" readonly rows="9" class="mt-2 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900"></textarea>
+<button id="select-fallback" type="button" class="mt-2 underline text-sm">전체 내용 선택</button></div>
+<p class="text-xs text-slate-500 mt-4">입력 내용은 이 페이지에서만 처리됩니다. 문자·이메일 작성창을 여는 것으로 접수되지는 않습니다.</p>
+<noscript><p>JavaScript를 켜면 요약 생성·복사를 이용할 수 있습니다. 아래 연락처로 직접 문의해 주세요.</p></noscript>
+</div></section>
+<script>
+(() => {
+  const config = {"heading": "[상담 문의] 집다움", "phone": "01087473800", "email": "", "note": "상담 조건 문의입니다. 서비스 제공 여부·가격·예약 가능 시간은 별도 확인 부탁드립니다."};
+  const form = document.getElementById('inquiry-form');
+  const fields = [...form.querySelectorAll('[data-summary-label]')];
+  const output = document.getElementById('summary-output');
+  const feedback = document.getElementById('copy-feedback');
+  const copyButton = document.getElementById('copy-summary');
+  const fallback = document.getElementById('copy-fallback');
+  const fallbackText = document.getElementById('fallback-text');
+  let version = 0;
 
-  <!-- Transparent Preview Notice Banner -->
-  <div class="bg-amber-50 border-b border-amber-200 text-amber-900 px-4 py-2.5 text-center text-xs md:text-sm font-medium">
-    <span class="inline-block font-bold mr-1">[맞춤 시안 미리보기]</span>
-    <strong>집다움</strong> 전용 데모입니다. 실제 사진·가격·연락처로 즉시 교체 가능합니다.
-    <a href="../../index.html" class="underline font-semibold ml-2 hover:text-amber-700">제작 안내 보기 →</a>
-  </div>
+  function updateSummary() {
+    version += 1;
+    const lines = [config.heading, ...fields.map(field =>
+      `${field.dataset.summaryLabel}: ${field.value.trim() || '미정'}`), config.note];
+    output.value = lines.join('\n');
+    fallbackText.value = output.value;
+    feedback.textContent = '';
+    fallback.hidden = true;
+    const sms = document.getElementById('sms-link');
+    if (sms && config.phone) {
+      // iOS uses &body=; Android and other clients generally use ?body=.
+      const ios = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      sms.href = `sms:${config.phone}${ios ? '&' : '?'}body=${encodeURIComponent(output.value)}`;
+    }
+    const email = document.getElementById('email-link');
+    if (email && config.email) {
+      email.href = `mailto:${config.email}?subject=${encodeURIComponent(config.heading)}&body=${encodeURIComponent(output.value)}`;
+    }
+  }
 
-  <!-- Header -->
-  <header class="sticky top-0 z-30 backdrop-blur-md bg-white/85 border-b border-black/5">
-    <div class="max-w-5xl mx-auto px-5 h-16 flex items-center justify-between">
-      <div class="font-extrabold text-lg tracking-tight">집다움</div>
-      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-[#57534E]">
-        <a href="#services" class="hover:opacity-75">주요 서비스</a>
-        <a href="#quote-calc" class="hover:opacity-75">1분 견적·상담</a>
-        <a href="#why" class="hover:opacity-75">강점</a>
-        <a href="#faq" class="hover:opacity-75">자주 묻는 질문</a>
-      </nav>
-      <a href="#quote-calc" class="px-4 py-2 rounded-xl text-xs md:text-sm font-bold bg-[#B48A5A] hover:bg-[#9E7649] text-white transition">
-        빠른 상담
-      </a>
-    </div>
-  </header>
+  form.addEventListener('input', updateSummary);
+  form.addEventListener('change', updateSummary);
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    updateSummary();
+    feedback.textContent = '요약을 생성했습니다. 복사하거나 문의 작성창을 열어주세요.';
+  });
+  copyButton.addEventListener('click', async () => {
+    updateSummary();
+    const copyVersion = version;
+    const text = output.value;
+    copyButton.disabled = true;
+    feedback.textContent = '복사 중입니다…';
+    try {
+      if (!navigator.clipboard || !navigator.clipboard.writeText) throw new Error('Clipboard unavailable');
+      await navigator.clipboard.writeText(text);
+      if (copyVersion === version) feedback.textContent = '복사되었습니다. 문의할 채널에 붙여넣어 주세요.';
+    } catch (error) {
+      if (copyVersion === version) {
+        feedback.textContent = '자동 복사를 하지 못했습니다. 아래 내용을 선택해 직접 복사해 주세요.';
+        fallback.hidden = false;
+        fallbackText.value = text;
+        fallbackText.focus();
+        fallbackText.select();
+        fallbackText.setSelectionRange(0, text.length);
+      }
+    } finally {
+      copyButton.disabled = false;
+    }
+  });
+  document.getElementById('select-fallback').addEventListener('click', () => {
+    fallbackText.focus();
+    fallbackText.select();
+    fallbackText.setSelectionRange(0, fallbackText.value.length);
+  });
+  updateSummary();
+})();
+</script>
 
-  <!-- Hero -->
-  <section class="bg-gradient-to-br from-[#1C1917] via-[#292524] to-[#3F3731] text-[#FAF8F5] py-16 md:py-24 px-5">
-    <div class="max-w-5xl mx-auto">
-      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-xs font-semibold mb-5">
-        <span>📍 서울 서초구 · 노원구 · 수도권</span>
-        <span class="opacity-50">|</span>
-        <span>주거 · 상업 인테리어</span>
-      </div>
-      <h1 class="text-3xl md:text-5xl font-extrabold leading-tight tracking-tight mb-5">
-        공간이 바뀌면<br/>일상의 품격이 달라집니다
-      </h1>
-      <p class="text-base md:text-lg opacity-85 max-w-2xl leading-relaxed mb-8">
-        집다움은(는) 서울 서초구 · 노원구 · 수도권 지역 고객님께 투명한 공정별 견적과 감각적인 설계로, 오래 머물고 싶은 공간을 완성합니다.
-      </p>
-      <div class="flex flex-wrap gap-3">
-        <a href="#quote-calc" class="px-6 py-3.5 rounded-xl font-bold text-sm md:text-base bg-[#B48A5A] hover:bg-[#9E7649] text-white shadow-lg transition">
-          1분 만에 예상 견적 확인하기
-        </a>
-        <a href="#contact" class="px-6 py-3.5 rounded-xl font-bold text-sm md:text-base bg-white/10 hover:bg-white/20 text-white transition">
-          상담 채널 바로가기
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Services -->
-  <section id="services" class="max-w-5xl mx-auto px-5 py-16">
-    <div class="mb-8">
-      <span class="text-xs font-bold uppercase tracking-wider text-[#B48A5A]">Services</span>
-      <h2 class="text-2xl md:text-3xl font-extrabold mt-1">집다움 주요 프로그램</h2>
-    </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-      
-        <div class="rounded-2xl p-6 bg-white border border-[#E7E2DA] hover:shadow-md transition">
-          <div class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#F3ECE2] text-[#8C6538] font-bold text-sm mb-4">01</div>
-          <h3 class="text-lg font-bold mb-2">주거공간 전체 리모델링</h3>
-          <p class="text-sm text-[#57534E] leading-relaxed">고객의 상황과 공간·컨디션에 맞춘 1:1 전담 케어로 최상의 결과를 약속드립니다.</p>
-        </div>
-        
-
-        <div class="rounded-2xl p-6 bg-white border border-[#E7E2DA] hover:shadow-md transition">
-          <div class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#F3ECE2] text-[#8C6538] font-bold text-sm mb-4">02</div>
-          <h3 class="text-lg font-bold mb-2">아파트 평형별 맞춤 인테리어</h3>
-          <p class="text-sm text-[#57534E] leading-relaxed">고객의 상황과 공간·컨디션에 맞춘 1:1 전담 케어로 최상의 결과를 약속드립니다.</p>
-        </div>
-        
-
-        <div class="rounded-2xl p-6 bg-white border border-[#E7E2DA] hover:shadow-md transition">
-          <div class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#F3ECE2] text-[#8C6538] font-bold text-sm mb-4">03</div>
-          <h3 class="text-lg font-bold mb-2">주방 · 욕실 부분 시공</h3>
-          <p class="text-sm text-[#57534E] leading-relaxed">고객의 상황과 공간·컨디션에 맞춘 1:1 전담 케어로 최상의 결과를 약속드립니다.</p>
-        </div>
-        
-
-        <div class="rounded-2xl p-6 bg-white border border-[#E7E2DA] hover:shadow-md transition">
-          <div class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#F3ECE2] text-[#8C6538] font-bold text-sm mb-4">04</div>
-          <h3 class="text-lg font-bold mb-2">실측 기반 1:1 투명 견적</h3>
-          <p class="text-sm text-[#57534E] leading-relaxed">고객의 상황과 공간·컨디션에 맞춘 1:1 전담 케어로 최상의 결과를 약속드립니다.</p>
-        </div>
-        
-    </div>
-  </section>
-
-  <!-- Interactive Quote / Consultation Calculator -->
-  <section class="max-w-3xl mx-auto px-5 py-8">
-    
-        <div id="quote-calc" class="rounded-2xl bg-white border border-stone-200 shadow-sm p-6 md:p-8">
-          <div class="flex items-center justify-between gap-2 mb-6">
-            <div>
-              <span class="text-xs font-bold uppercase tracking-wider text-[#B48A5A]">1분 간편 견적</span>
-              <h3 class="text-xl md:text-2xl font-bold mt-1">예상 공사 범위 확인하기</h3>
-            </div>
-            <span class="text-xs px-3 py-1 rounded-full bg-stone-100 text-stone-600 font-medium">무료 상담</span>
-          </div>
-          <div class="space-y-5">
-            <div>
-              <label class="block text-sm font-semibold mb-2">1. 시공 평형대</label>
-              <div class="grid grid-cols-3 gap-2">
-                <button type="button" onclick="selectOpt('size', '20평대 이하', 2200, this)" class="calc-btn-size border rounded-xl py-2.5 text-sm font-medium border-[#B48A5A] bg-[#FBF7F1] text-[#8C6538]">20평대 이하</button>
-                <button type="button" onclick="selectOpt('size', '30평대', 3200, this)" class="calc-btn-size border border-stone-200 rounded-xl py-2.5 text-sm font-medium hover:border-stone-400">30평대</button>
-                <button type="button" onclick="selectOpt('size', '40평대 이상', 4500, this)" class="calc-btn-size border border-stone-200 rounded-xl py-2.5 text-sm font-medium hover:border-stone-400">40평대 이상</button>
-              </div>
-            </div>
-            <div>
-              <label class="block text-sm font-semibold mb-2">2. 희망 시공 범위</label>
-              <div class="grid grid-cols-3 gap-2">
-                <button type="button" onclick="selectOpt('scope', '전체 올수리', 1.0, this)" class="calc-btn-scope border rounded-xl py-2.5 text-sm font-medium border-[#B48A5A] bg-[#FBF7F1] text-[#8C6538]">전체 올수리</button>
-                <button type="button" onclick="selectOpt('scope', '주방·욕실 중심', 0.45, this)" class="calc-btn-scope border border-stone-200 rounded-xl py-2.5 text-sm font-medium hover:border-stone-400">주방·욕실</button>
-                <button type="button" onclick="selectOpt('scope', '도배·마루·부분', 0.25, this)" class="calc-btn-scope border border-stone-200 rounded-xl py-2.5 text-sm font-medium hover:border-stone-400">부분 시공</button>
-              </div>
-            </div>
-            <div>
-              <label class="block text-sm font-semibold mb-2">3. 입주 / 시공 예정 시기</label>
-              <select id="timing-select" onchange="updateSummary()" class="w-full border border-stone-200 rounded-xl px-4 py-3 text-sm bg-white">
-                <option value="1개월 이내 (긴급)">1개월 이내 (긴급)</option>
-                <option value="1~2개월 이내">1~2개월 이내</option>
-                <option value="3개월 이후 / 단순 견적 비교">3개월 이후 / 단순 견적 비교</option>
-              </select>
-            </div>
-            <div class="rounded-xl bg-[#FAF8F5] border border-[#E7E2DA] p-5">
-              <div class="text-xs text-stone-500 font-medium">예상 참고 범위 (자재·현장 상태에 따라 변동)</div>
-              <div id="estimate-output" class="text-2xl font-extrabold text-[#1C1917] mt-1">약 2,000만 ~ 2,500만 원대</div>
-              <p id="summary-text" class="text-xs text-stone-600 mt-2 leading-relaxed"></p>
-            </div>
-            <button type="button" onclick="copySummary()" class="w-full py-3.5 rounded-xl font-bold text-sm bg-[#B48A5A] hover:bg-[#9E7649] text-white transition shadow-sm">
-              견적 요약 복사하고 집다움에 상담하기
-            </button>
-            <p id="copy-feedback" class="hidden text-center text-xs font-semibold text-emerald-700">복사되었습니다! 아래 연락처나 카카오톡으로 바로 붙여넣어 주세요.</p>
-          </div>
-        </div>
-        <script>
-          const state = { sizeLabel: '20평대 이하', basePrice: 2200, scopeLabel: '전체 올수리', mult: 1.0 };
-          function selectOpt(group, label, val, el) {
-            document.querySelectorAll('.calc-btn-' + group).forEach(b => {
-              b.className = 'calc-btn-' + group + ' border border-stone-200 rounded-xl py-2.5 text-sm font-medium hover:border-stone-400';
-            });
-            el.className = 'calc-btn-' + group + ' border rounded-xl py-2.5 text-sm font-medium border-[#B48A5A] bg-[#FBF7F1] text-[#8C6538]';
-            if (group === 'size') { state.sizeLabel = label; state.basePrice = val; }
-            else { state.scopeLabel = label; state.mult = val; }
-            updateSummary();
-          }
-          function updateSummary() {
-            const mid = Math.round(state.basePrice * state.mult / 50) * 50;
-            const low = Math.max(200, mid - 250);
-            const high = mid + 300;
-            const timing = document.getElementById('timing-select').value;
-            document.getElementById('estimate-output').textContent = `약 ${low.toLocaleString()}만 ~ ${high.toLocaleString()}만 원대`;
-            document.getElementById('summary-text').textContent = `[견적문의] 집다움 / ${state.sizeLabel} / ${state.scopeLabel} / 희망시기: ${timing}`;
-          }
-          function copySummary() {
-            const txt = document.getElementById('summary-text').textContent + ' (예상범위 확인 후 실측 상담 요청드립니다)';
-            navigator.clipboard?.writeText(txt);
-            const fb = document.getElementById('copy-feedback');
-            fb.classList.remove('hidden');
-            setTimeout(() => fb.classList.add('hidden'), 4000);
-          }
-          updateSummary();
-        </script>
-        
-  </section>
-
-  <!-- Why Us -->
-  <section id="why" class="max-w-5xl mx-auto px-5 py-16">
-    <div class="mb-8">
-      <span class="text-xs font-bold uppercase tracking-wider text-[#B48A5A]">Why 집다움</span>
-      <h2 class="text-2xl md:text-3xl font-extrabold mt-1">고객이 선택하는 3가지 이유</h2>
-    </div>
-    <div class="grid md:grid-cols-3 gap-4">
-      
-        <div class="rounded-2xl p-6 bg-white border border-[#E7E2DA]">
-          <h3 class="text-base font-bold text-[#B48A5A] mb-2">01. 실측 기반 투명 견적</h3>
-          <p class="text-sm text-[#57534E] leading-relaxed">불필요한 추가 비용 없이 자재 등급과 공정별 단가를 명확히 안내합니다.</p>
-        </div>
-        
-
-        <div class="rounded-2xl p-6 bg-white border border-[#E7E2DA]">
-          <h3 class="text-base font-bold text-[#B48A5A] mb-2">02. 책임 직영 시공</h3>
-          <p class="text-sm text-[#57534E] leading-relaxed">디자인 설계부터 마감 검수까지 전담 디렉터가 현장을 직접 관리합니다.</p>
-        </div>
-        
-
-        <div class="rounded-2xl p-6 bg-white border border-[#E7E2DA]">
-          <h3 class="text-base font-bold text-[#B48A5A] mb-2">03. 철저한 사후 A/S</h3>
-          <p class="text-sm text-[#57534E] leading-relaxed">입주 후 발생할 수 있는 작은 하자까지 빠르게 책임지고 케어합니다.</p>
-        </div>
-        
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section id="faq" class="max-w-3xl mx-auto px-5 py-10">
-    <div class="mb-6">
-      <span class="text-xs font-bold uppercase tracking-wider text-[#B48A5A]">FAQ</span>
-      <h2 class="text-2xl font-extrabold mt-1">자주 묻는 질문</h2>
-    </div>
-    <div class="space-y-3">
-      
-        <details class="group rounded-2xl bg-white border border-[#E7E2DA] p-5">
-          <summary class="flex cursor-pointer items-center justify-between font-semibold text-sm md:text-base list-none">
-            <span>평형별 전체 리모델링 기간은 얼마나 걸리나요?</span>
-            <span class="transition group-open:rotate-180 text-xs opacity-60">▼</span>
-          </summary>
-          <p class="mt-3 text-sm text-[#57534E] leading-relaxed">일반적으로 20~30평대 전체 공사는 철거 포함 약 3~4주, 부분 시공은 3~7일 정도 소요됩니다.</p>
-        </details>
-        
-
-        <details class="group rounded-2xl bg-white border border-[#E7E2DA] p-5">
-          <summary class="flex cursor-pointer items-center justify-between font-semibold text-sm md:text-base list-none">
-            <span>예산에 맞춰 자재를 조정할 수 있나요?</span>
-            <span class="transition group-open:rotate-180 text-xs opacity-60">▼</span>
-          </summary>
-          <p class="mt-3 text-sm text-[#57534E] leading-relaxed">네, 가능합니다. 무료 상담 시 희망 예산을 알려주시면 가성비 높은 최적의 자재 조합을 제안해 드립니다.</p>
-        </details>
-        
-
-        <details class="group rounded-2xl bg-white border border-[#E7E2DA] p-5">
-          <summary class="flex cursor-pointer items-center justify-between font-semibold text-sm md:text-base list-none">
-            <span>실측 및 방문 견적은 무료인가요?</span>
-            <span class="transition group-open:rotate-180 text-xs opacity-60">▼</span>
-          </summary>
-          <p class="mt-3 text-sm text-[#57534E] leading-relaxed">네, 사전 온라인/유선 상담 후 일정 조율을 통해 무료 방문 실측 및 상세 견적서를 제공해 드립니다.</p>
-        </details>
-        
-    </div>
-  </section>
-
-  <!-- Contact / Location Placeholder -->
-  <section id="contact" class="max-w-5xl mx-auto px-5 py-16">
-    <div class="rounded-2xl bg-white border border-[#E7E2DA] p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
-      <div>
-        <span class="inline-block text-xs font-bold px-2.5 py-1 rounded-full bg-[#F3ECE2] text-[#8C6538] mb-3">상담 및 예약 안내</span>
-        <h2 class="text-xl md:text-2xl font-extrabold mb-2">집다움</h2>
-        <p class="text-sm text-[#57534E] mb-1"><strong>활동 지역:</strong> 서울 서초구 · 노원구 · 수도권</p>
-        <p class="text-sm text-[#57534E] mb-1"><strong>운영 시간:</strong> 평일 · 주말 09:00 ~ 20:00 (예약 상담 가능)</p>
-        <p class="text-sm text-[#57534E]"><strong>기존 채널:</strong> 전화 / 네이버 블로그 — 010-8747-3800 (https://blog.naver.com/kwj3800)</p>
-      </div>
-      <div class="flex flex-col gap-2 min-w-[220px]">
-        <a href="#quote-calc" class="text-center px-5 py-3 rounded-xl font-bold text-sm bg-[#B48A5A] hover:bg-[#9E7649] text-white transition">
-          견적 요약 다시 작성하기
-        </a>
-        <a href="../../index.html" class="text-center px-5 py-3 rounded-xl font-bold text-sm border border-black/10 hover:bg-black/5 transition">
-          이 웹사이트 도입 문의하기
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="border-t border-black/5 py-8 px-5 text-center text-xs text-[#57534E]">
-    <p>본 페이지는 <strong>집다움</strong>의 모바일 전환율 향상을 위해 제작된 무료 시안 미리보기입니다.</p>
-    <p class="mt-1 opacity-75">실제 사진·상세 주소·카카오톡/네이버예약 링크 연동 후 당일/익일 즉시 배포 가능합니다.</p>
-  </footer>
-
-  <!-- Sticky Mobile Bottom CTA -->
-  <div class="fixed bottom-0 inset-x-0 md:hidden z-40 bg-[#1C1917] text-white px-4 py-3 flex items-center gap-2 shadow-2xl">
-    <a href="#quote-calc" class="flex-1 text-center py-2.5 rounded-xl font-bold text-sm bg-white/15">무료 견적 계산</a>
-    <a href="#contact" class="flex-1 text-center py-2.5 rounded-xl font-bold text-sm bg-[#B48A5A] hover:bg-[#9E7649] text-white">빠른 상담 문의</a>
-  </div>
-
-</body>
-</html>
+<section class="max-w-5xl mx-auto px-5 py-12"><h2 class="text-2xl font-extrabold mb-6">상담 전 확인할 내용</h2>
+<div class="grid md:grid-cols-3 gap-4">
+<article class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><h3 class="font-bold mb-3">서비스 범위</h3><p class="text-sm text-slate-600">원하는 내용과 현장·방문 조건을 전달하고 제공 가능한 범위를 확인하세요.</p></article>
+<article class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><h3 class="font-bold mb-3">가격과 진행 조건</h3><p class="text-sm text-slate-600">확인되지 않은 가격은 표시하지 않습니다. 비용·포함 항목·변경 조건을 상담에서 확인하세요.</p></article>
+<article class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><h3 class="font-bold mb-3">일정과 절차</h3><p class="text-sm text-slate-600">선택한 일정은 희망 조건입니다. 가능 여부와 예약 절차를 업체에 확인하세요.</p></article>
+</div></section>
+<section id="contact" class="max-w-3xl mx-auto px-5 py-12"><div class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><h2 class="text-2xl font-bold mb-4">집다움 문의 채널</h2>
+<p class="text-sm leading-loose"><a class="underline" href="tel:01087473800">전화 010-8747-3800</a><br><a class="underline" href="https://blog.naver.com/kwj3800">블로그 안내 보기</a></p>
+<p class="text-xs text-slate-500 mt-4">기존 수집 자료 기준입니다. 연락처와 채널 운영 여부를 재확인해 주세요.</p>
+<a href="../../index.html#inquiry" class="underline text-sm inline-block mt-6">이 구성으로 웹사이트 제작 문의</a></div></section>
+</main><footer class="border-t border-black/10 px-5 py-8 text-center text-xs text-slate-500">시안의 상담 항목은 예시입니다. 실제 사진·서비스·문의 채널은 확인 후 반영합니다.</footer>
+<div class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-slate-900 p-3 flex gap-3"><a class="inline-block rounded-xl px-5 py-3 font-bold text-sm bg-indigo-600 text-white hover:bg-indigo-700 text-center flex-1" href="#quote-calc">상담 조건 선택</a><a class="inline-block rounded-xl px-5 py-3 font-bold text-sm bg-indigo-600 text-white hover:bg-indigo-700 text-center flex-1" href="#contact">문의 채널 보기</a></div>
+</body></html>
