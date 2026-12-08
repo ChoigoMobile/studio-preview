@@ -1,0 +1,106 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LeadFlow Global | Interactive Google Sheets Automation Demo</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }</style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+<div class="bg-indigo-950 text-indigo-100 px-5 py-3 text-center text-xs md:text-sm">
+  <strong>[Interactive Live Demo]</strong> Test the 1-second flow: Web Inquiry → Google Sheet Row → Owner Alert → 1-Click Client Reply.
+  <a href="./index.html" class="underline ml-2 text-white font-semibold">Back to LeadFlow Global</a>
+</div>
+<main class="max-w-6xl mx-auto px-5 py-10">
+  <h1 class="text-2xl md:text-4xl font-extrabold mb-3">Try the Zero-Cost Google Sheets CRM Flow</h1>
+  <p class="text-sm text-slate-600 mb-8 max-w-3xl">Fill in a test client inquiry on the left and click <strong>Run Automation Demo</strong>. Optionally paste your deployed Google Apps Script Web App URL to log to a real Google Sheet.</p>
+  <div class="grid lg:grid-cols-12 gap-6 items-start">
+    <section class="lg:col-span-5 rounded-2xl border border-slate-200 bg-white p-6 md:p-8">
+      <h2 class="text-lg font-extrabold mb-4">1. Incoming Client Inquiry</h2>
+      <div class="space-y-3 text-sm">
+        <div><label class="block font-semibold mb-1" for="en-name">Client Name</label><input id="en-name" type="text" value="Alex Morgan" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5"></div>
+        <div><label class="block font-semibold mb-1" for="en-phone">Phone / Email</label><input id="en-phone" type="text" value="alex@example.com" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5"></div>
+        <div><label class="block font-semibold mb-1" for="en-industry">Industry</label>
+          <select id="en-industry" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5 bg-white">
+            <option value="Home Services & Contractors">Home Services &amp; Contractors</option>
+            <option value="MedSpa & Wellness">MedSpa &amp; Wellness</option>
+            <option value="Real Estate & Staging">Real Estate &amp; Staging</option>
+            <option value="Freelance & Agency">Freelance &amp; Agency</option>
+            <option value="Coaching & Consulting">Coaching &amp; Consulting</option>
+          </select>
+        </div>
+        <div><label class="block font-semibold mb-1" for="en-scope">Inquiry Scope</label><input id="en-scope" type="text" value="Kitchen remodel estimate" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5"></div>
+        <div><label class="block font-semibold mb-1" for="en-timing">Timeline</label><input id="en-timing" type="text" value="Next week" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5"></div>
+        <details class="rounded-xl bg-slate-50 border border-slate-200 p-3">
+          <summary class="text-xs font-bold text-slate-700 cursor-pointer">Test with real Google Apps Script Webhook (Optional)</summary>
+          <input id="en-webhook" type="url" placeholder="https://script.google.com/macros/s/.../exec" class="mt-2 w-full border border-slate-200 rounded-lg px-3 py-2 text-xs bg-white">
+        </details>
+        <button id="en-run" type="button" class="inline-block rounded-xl px-5 py-3 font-bold text-sm bg-indigo-600 text-white hover:bg-indigo-700 text-center w-full">Run Automation Demo →</button>
+        <p id="en-webhook-status" class="text-xs text-slate-500"></p>
+      </div>
+    </section>
+    <section class="lg:col-span-7 space-y-5">
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8">
+        <div class="flex items-center justify-between mb-3"><h2 class="text-base font-extrabold">2. Google Sheet Row (Simulated)</h2><span class="text-xs px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-bold">Leads Tab</span></div>
+        <div class="overflow-x-auto"><table class="w-full text-xs text-left border-collapse">
+          <thead><tr class="border-b border-slate-200 text-slate-500"><th class="py-2 pr-3">Status</th><th class="py-2 pr-3">Client</th><th class="py-2 pr-3">Industry</th><th class="py-2 pr-3">Scope</th><th class="py-2">Timeline</th></tr></thead>
+          <tbody id="en-sheet-rows" class="divide-y divide-slate-100"><tr><td class="py-2 pr-3 font-bold text-emerald-700">New</td><td class="py-2 pr-3">Sarah Lee</td><td class="py-2 pr-3">MedSpa &amp; Wellness</td><td class="py-2 pr-3">Facial package consultation</td><td class="py-2">This Friday</td></tr></tbody>
+        </table></div>
+      </div>
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><h2 class="text-base font-extrabold mb-2">3. Instant Owner Email Alert</h2><div id="en-alert" class="rounded-xl bg-amber-50 border border-amber-200 p-4 text-xs text-amber-950 leading-relaxed"></div></div>
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><h2 class="text-base font-extrabold mb-2">4. 1-Click Client Reply Draft</h2>
+        <textarea id="en-draft" rows="4" class="w-full border border-slate-200 rounded-xl p-3 text-xs leading-relaxed"></textarea>
+        <div class="flex items-center gap-3 mt-3"><button id="en-copy" type="button" class="inline-block rounded-xl px-5 py-3 font-bold text-sm bg-indigo-600 text-white hover:bg-indigo-700 text-center">Copy Reply Draft</button><span id="en-copy-status" class="text-xs font-semibold text-slate-600"></span></div>
+      </div>
+    </section>
+  </div>
+</main>
+<script>
+const enTemplates = {
+  'Home Services & Contractors': (n, s, t) => `Hi ${n}, thanks for reaching out about ${s} (${t})! I'd be happy to give you a clear estimate—what day/time works best for a quick call or walkthrough?`,
+  'MedSpa & Wellness': (n, s, t) => `Hi ${n}, thanks for your interest in ${s}! Let me check our open slots for ${t} and share the best options with you.`,
+  'Real Estate & Staging': (n, s, t) => `Hi ${n}, thanks for contacting us regarding ${s} (${t}). Could you share the property address or square footage so we can prepare tailored options?`,
+  'Freelance & Agency': (n, s, t) => `Hi ${n}, great to hear from you about ${s} (${t})! Are you free for a 15-minute discovery call this week to align on scope?`,
+  'Coaching & Consulting': (n, s, t) => `Hi ${n}, thanks for reaching out about ${s} (${t}). Let me know two time slots that work for a quick intro session.`
+};
+function escEn(v) { return String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+async function runEnDemo() {
+  const name = document.getElementById('en-name').value.trim() || 'there';
+  const phone = document.getElementById('en-phone').value.trim() || '-';
+  const industry = document.getElementById('en-industry').value;
+  const scope = document.getElementById('en-scope').value.trim() || 'your inquiry';
+  const timing = document.getElementById('en-timing').value.trim() || 'flexible';
+  const row = document.createElement('tr');
+  row.innerHTML = `<td class="py-2 pr-3 font-bold text-indigo-700">Just now</td><td class="py-2 pr-3">${escEn(name)}</td><td class="py-2 pr-3">${escEn(industry)}</td><td class="py-2 pr-3">${escEn(scope)}</td><td class="py-2">${escEn(timing)}</td>`;
+  document.getElementById('en-sheet-rows').prepend(row);
+  document.getElementById('en-alert').innerHTML = `<strong>[New Lead]</strong> ${escEn(name)} (${escEn(phone)}) · ${escEn(industry)}<br>Scope: ${escEn(scope)} · Timeline: ${escEn(timing)}`;
+  document.getElementById('en-draft').value = (enTemplates[industry] || enTemplates['Freelance & Agency'])(name, scope, timing);
+  const webhook = document.getElementById('en-webhook').value.trim();
+  const st = document.getElementById('en-webhook-status');
+  if (webhook) {
+    st.textContent = 'Sending to Apps Script webhook...';
+    try {
+      const res = await fetch(webhook, { method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify({name, phone, industry, scope, timing, note: 'Global Demo'}) });
+      st.textContent = res.ok ? 'Logged to your Google Sheet!' : `HTTP ${res.status}`;
+    } catch (e) {
+      st.textContent = 'Webhook error: check URL and Web App access ("Anyone").';
+    }
+  } else {
+    st.textContent = 'Simulated locally in browser.';
+  }
+}
+document.getElementById('en-run').addEventListener('click', runEnDemo);
+document.getElementById('en-copy').addEventListener('click', async () => {
+  const box = document.getElementById('en-draft');
+  const st = document.getElementById('en-copy-status');
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(box.value);
+      st.textContent = 'Copied to clipboard!';
+      return;
+    }
+  } catch (_) {}
+  box.focus(); box.select();
+  st.textContent = 'Clipboard blocked—press Ctrl+C to copy.';
+});
+runEnDemo();
+</script>
+</body></html>
