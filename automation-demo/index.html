@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>LeadFlow KR | B2B 상담 자동화 라이브 데모</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+body { font-family: Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif; }
+[hidden] { display: none !important; }
+a[aria-disabled="true"] { opacity: .5; cursor: not-allowed; }
+:focus-visible { outline: 3px solid #818cf8; outline-offset: 3px; }
+</style></head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+<div class="bg-indigo-950 text-indigo-100 px-5 py-3 text-center text-xs md:text-sm">
+  <strong>[B2B 상담 자동화 라이브 데모]</strong> 고객 문의 접수 → 구글 시트 기록 → 1차 응대 초안 생성 흐름을 직접 테스트해 보세요.
+  <a href="../index.html" class="underline ml-2 text-white font-semibold">메인 안내로 돌아가기</a>
+</div>
+<header class="bg-white border-b border-slate-200">
+  <div class="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between gap-3">
+    <strong class="text-lg">LeadFlow KR 자동화 데모</strong>
+    <a href="../index.html#inquiry" class="inline-block rounded-xl px-5 py-3 font-bold text-sm bg-indigo-600 text-white hover:bg-indigo-700 text-center">1,500,000원 패키지 문의</a>
+  </div>
+</header>
+<main class="max-w-6xl mx-auto px-5 py-10">
+  <div class="mb-8">
+    <p class="text-xs font-bold text-indigo-600 uppercase tracking-wider">Stage 1 → Stage 2 Live Workflow</p>
+    <h1 class="text-2xl md:text-4xl font-extrabold mt-2">문의가 들어오면 1초 만에 정리·알림·응대 초안까지</h1>
+    <p class="text-sm text-slate-600 mt-3 max-w-3xl">왼쪽 테스트 폼에 내용을 입력하고 <strong>자동화 테스트 실행</strong>을 누르면, 오른쪽에 구글 시트 기록·사장님 알림·복사용 1차 응대 초안이 즉시 생성됩니다. (선택 사항: 배포한 Google Apps Script 웹 앱 URL을 입력하면 실제 구글 시트에도 동시 전송됩니다.)</p>
+  </div>
+  <div class="grid lg:grid-cols-12 gap-6 items-start">
+    <section class="lg:col-span-5 rounded-2xl border border-slate-200 bg-white p-6 md:p-8">
+      <h2 class="text-lg font-extrabold mb-4">1. 고객 문의 접수 화면 (예시)</h2>
+      <div class="space-y-3 text-sm">
+        <div><label class="block font-semibold mb-1" for="demo-name">고객명</label><input id="demo-name" type="text" value="김민수" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5"></div>
+        <div><label class="block font-semibold mb-1" for="demo-phone">연락처</label><input id="demo-phone" type="text" value="010-1234-5678" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5"></div>
+        <div><label class="block font-semibold mb-1" for="demo-industry">업종</label>
+          <select id="demo-industry" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5 bg-white">
+            <option value="주거 인테리어">주거 인테리어</option>
+            <option value="상업 인테리어">상업 인테리어</option>
+            <option value="필라테스/에스테틱">필라테스/에스테틱</option>
+            <option value="입주청소/홈케어">입주청소/홈케어</option>
+          </select>
+        </div>
+        <div><label class="block font-semibold mb-1" for="demo-scope">문의 내용</label><input id="demo-scope" type="text" value="30평대 주방·욕실 부분 시공 상담" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5"></div>
+        <div><label class="block font-semibold mb-1" for="demo-timing">희망 일정</label><input id="demo-timing" type="text" value="다음 주 평일 오전" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5"></div>
+        <details class="rounded-xl bg-slate-50 border border-slate-200 p-3">
+          <summary class="text-xs font-bold text-slate-700 cursor-pointer">실제 Google Apps Script 웹훅 연동 테스트 (선택)</summary>
+          <input id="demo-webhook" type="url" placeholder="https://script.google.com/macros/s/.../exec" class="mt-2 w-full border border-slate-200 rounded-lg px-3 py-2 text-xs bg-white">
+        </details>
+        <button id="run-auto-demo" type="button" class="inline-block rounded-xl px-5 py-3 font-bold text-sm bg-indigo-600 text-white hover:bg-indigo-700 text-center w-full">자동화 테스트 실행 →</button>
+        <p id="webhook-status" class="text-xs text-slate-500"></p>
+      </div>
+    </section>
+    <section class="lg:col-span-7 space-y-5">
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8">
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="text-base font-extrabold">2. 구글 시트 실시간 자동 기록 (시뮬레이션)</h2>
+          <span class="text-xs px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-bold">Leads 시트</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs text-left border-collapse">
+            <thead><tr class="border-b border-slate-200 text-slate-500"><th class="py-2 pr-3">상태</th><th class="py-2 pr-3">고객명</th><th class="py-2 pr-3">업종</th><th class="py-2 pr-3">문의 내용</th><th class="py-2">희망 일정</th></tr></thead>
+            <tbody id="sheet-rows" class="divide-y divide-slate-100">
+              <tr><td class="py-2 pr-3 font-bold text-emerald-700">신규접수</td><td class="py-2 pr-3">박지연</td><td class="py-2 pr-3">필라테스/에스테틱</td><td class="py-2 pr-3">1:1 체험 수업 문의</td><td class="py-2">이번 주 목요일</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8">
+        <h2 class="text-base font-extrabold mb-2">3. 사장님 즉시 알림 미리보기</h2>
+        <div id="owner-alert" class="rounded-xl bg-amber-50 border border-amber-200 p-4 text-xs text-amber-950 leading-relaxed">
+          테스트 실행 버튼을 누르면 신규 문의 알림 카드가 여기에 표시됩니다.
+        </div>
+      </div>
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8">
+        <h2 class="text-base font-extrabold mb-2">4. 1초 응대 초안 (크롬 확장프로그램 동일 로직)</h2>
+        <textarea id="auto-draft" rows="4" class="w-full border border-slate-200 rounded-xl p-3 text-xs leading-relaxed"></textarea>
+        <div class="flex flex-wrap items-center gap-3 mt-3">
+          <button id="copy-auto-draft" type="button" class="inline-block rounded-xl px-5 py-3 font-bold text-sm bg-indigo-600 text-white hover:bg-indigo-700 text-center">응대 초안 복사</button>
+          <span id="copy-auto-status" class="text-xs font-semibold text-slate-600"></span>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<script>
+const draftTemplates = {
+  '주거 인테리어': (n, s, t) => `안녕하세요, ${n}님! 주거 인테리어 문의 감사합니다.\n접수하신 [${s}] (${t}) 확인했습니다. 평형과 원하시는 공정 범위에 맞춰 안내드릴 수 있도록 편하신 통화 시간을 알려주세요.`,
+  '상업 인테리어': (n, s, t) => `안녕하세요, ${n}님! 상업·오피스 공간 시공 문의 감사합니다.\n접수하신 [${s}] (${t}) 기준으로 미팅 및 현장 확인 일정을 조율해 드리겠습니다.`,
+  '필라테스/에스테틱': (n, s, t) => `안녕하세요, ${n}님! 프로그램 예약 문의 감사합니다.\n선택하신 [${s}] (${t}) 기준으로 가능한 예약 타임을 확인해 안내드리겠습니다.`,
+  '입주청소/홈케어': (n, s, t) => `안녕하세요, ${n}님! 홈케어 일정 문의 감사합니다.\n문의하신 [${s}] (${t}) 관련하여 작업 가능 일정과 상세 안내를 드리겠습니다.`
+};
+function escHtml(v) {
+  return String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+async function runAutoDemo() {
+  const name = document.getElementById('demo-name').value.trim() || '고객';
+  const phone = document.getElementById('demo-phone').value.trim() || '미입력';
+  const industry = document.getElementById('demo-industry').value;
+  const scope = document.getElementById('demo-scope').value.trim() || '상담 문의';
+  const timing = document.getElementById('demo-timing').value.trim() || '미정';
+  const tbody = document.getElementById('sheet-rows');
+  const row = document.createElement('tr');
+  row.innerHTML = `<td class="py-2 pr-3 font-bold text-indigo-700">방금접수</td><td class="py-2 pr-3">${escHtml(name)}</td><td class="py-2 pr-3">${escHtml(industry)}</td><td class="py-2 pr-3">${escHtml(scope)}</td><td class="py-2">${escHtml(timing)}</td>`;
+  tbody.prepend(row);
+  document.getElementById('owner-alert').innerHTML = `<strong>[신규 문의 이메일/알림]</strong> ${escHtml(name)} (${escHtml(phone)}) · ${escHtml(industry)}<br>내용: ${escHtml(scope)} · 희망 일정: ${escHtml(timing)}`;
+  const builder = draftTemplates[industry] || draftTemplates['주거 인테리어'];
+  document.getElementById('auto-draft').value = builder(name, scope, timing);
+  const webhook = document.getElementById('demo-webhook').value.trim();
+  const statusEl = document.getElementById('webhook-status');
+  if (webhook) {
+    statusEl.textContent = '실제 Apps Script 웹훅으로 전송 중...';
+    try {
+      const res = await fetch(webhook, { method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify({name, phone, industry, scope, timing, note: '라이브 데모 테스트'}) });
+      statusEl.textContent = res.ok ? '실제 구글 시트 웹훅 전송 완료!' : `전송 응답 코드: ${res.status}`;
+    } catch (e) {
+      statusEl.textContent = '웹훅 전송 실패: URL 및 Apps Script 배포 권한(모든 사용자)을 확인하세요.';
+    }
+  } else {
+    statusEl.textContent = '화면 시뮬레이션으로 즉시 반영되었습니다.';
+  }
+}
+document.getElementById('run-auto-demo').addEventListener('click', runAutoDemo);
+document.getElementById('copy-auto-draft').addEventListener('click', async () => {
+  const box = document.getElementById('auto-draft');
+  const st = document.getElementById('copy-auto-status');
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(box.value);
+      st.textContent = '응대 초안이 복사되었습니다.';
+      return;
+    }
+  } catch (_) {}
+  box.focus();
+  box.select();
+  st.textContent = '자동 복사가 차단되었습니다. 위 박스에서 직접 복사해 주세요.';
+});
+runAutoDemo();
+</script>
+</body></html>
