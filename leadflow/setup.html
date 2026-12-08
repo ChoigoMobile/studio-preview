@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LeadFlow KR | 구글 시트 5분 연결 가이드</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+body { font-family: Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif; }
+[hidden] { display: none !important; }
+a[aria-disabled="true"] { opacity: .5; cursor: not-allowed; }
+:focus-visible { outline: 3px solid #818cf8; outline-offset: 3px; }
+</style></head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+<header class="bg-white border-b border-slate-200"><div class="max-w-3xl mx-auto px-5 py-4 flex justify-between"><strong>LeadFlow KR · 연결 가이드</strong><a class="underline text-sm" href="./index.html">제품 안내로 돌아가기</a></div></header>
+<main class="max-w-3xl mx-auto px-5 py-10">
+<p class="text-sm font-bold text-indigo-700">5분이면 연결 완료</p><h1 class="text-3xl font-extrabold mt-2">내 구글 시트를 LeadFlow에 연결하기</h1>
+<p class="text-slate-600 mt-4 leading-relaxed">코드를 한 번 복사해 내 시트에 붙여 넣으면, 확장 프로그램에서 상담 기록을 시트로 보낼 수 있습니다. 아래 순서대로 진행하세요.</p>
+<ol class="space-y-4 mt-8">
+<li class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><h2 class="font-bold">1. 새 Google 스프레드시트 만들기</h2><p class="text-sm text-slate-600 mt-2">Google Sheets에서 빈 스프레드시트를 만들고 알아보기 쉬운 이름(예: LeadFlow 고객 문의)을 붙입니다. 이 시트가 상담 기록을 보관합니다.</p></li>
+<li class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><h2 class="font-bold">2. 확장 프로그램 메뉴에서 Apps Script 열기</h2><p class="text-sm text-slate-600 mt-2">시트 상단 메뉴에서 <strong>확장 프로그램 → Apps Script</strong>를 누릅니다. 새 탭에 스크립트 편집기가 열립니다.</p></li>
+<li class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><h2 class="font-bold">3. Code.gs를 교체하고 저장하기</h2><p class="text-sm text-slate-600 mt-2">편집기의 기본 코드를 모두 지우고 제공된 <code>Code.gs</code> 내용을 붙여 넣습니다. 디스크 모양 저장 아이콘을 누르고 프로젝트 이름을 정합니다. 첫 기록을 보내면 <code>Leads</code> 탭과 열 제목이 자동으로 만들어집니다.</p></li>
+<li class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><h2 class="font-bold">4. 웹 앱으로 배포하기</h2><p class="text-sm text-slate-600 mt-2">오른쪽 위 <strong>배포 → 새 배포</strong>를 선택하고 톱니바퀴에서 <strong>웹 앱</strong>을 고릅니다. 실행 사용자(Execute as)는 <strong>나(Me)</strong>, 액세스 권한(Who has access)은 <strong>모든 사용자(Anyone)</strong>로 설정한 뒤 <strong>배포</strong>를 누릅니다.</p></li>
+<li class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><h2 class="font-bold">5. Google 권한 승인하기</h2><p class="text-sm text-slate-600 mt-2">화면 안내에 따라 내 Google 계정을 선택하고 요청된 Sheets 및 이메일 권한을 허용합니다. “Google에서 확인하지 않은 앱” 경고가 나오면 <strong>고급(Advanced) → 프로젝트로 이동(안전하지 않음)(Go to project (unsafe))</strong>을 선택한 다음 계속 진행합니다. 본인이 직접 만든 스크립트인지 확인하고 승인하세요.</p></li>
+<li class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><h2 class="font-bold">6. /exec 주소 복사하기</h2><p class="text-sm text-slate-600 mt-2">배포 완료 창에서 웹 앱 URL을 복사합니다. 주소 끝이 <code>/exec</code>인지 확인하세요. 편집기 URL이나 <code>/dev</code> 주소는 사용하지 않습니다.</p></li>
+<li class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8"><h2 class="font-bold">7. LeadFlow 확장 프로그램에서 연결하고 동기화하기</h2><p class="text-sm text-slate-600 mt-2">LeadFlow Chrome Extension을 열고 <strong>Google Sheets Connection</strong>에 URL을 붙여 넣습니다. <strong>Allow permission</strong>을 누른 뒤 <strong>Sync to Sheets</strong>를 클릭합니다. 테스트 문의를 보내고 시트에 새 행이 생겼는지 확인하세요.</p></li>
+</ol>
+<section class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8 mt-8"><h2 class="text-xl font-extrabold">문제 해결</h2><div class="space-y-4 mt-4 text-sm text-slate-700">
+<p><strong>403 오류 또는 HTML 페이지가 보여요</strong><br>웹 앱 배포에서 액세스 권한이 <strong>Anyone</strong>인지 확인하세요. 코드를 수정한 뒤에는 <strong>배포 → 배포 관리 → 수정</strong>에서 새 버전을 배포해야 합니다. 복사한 URL이 <code>/exec</code>로 끝나는지도 확인하세요.</p>
+<p><strong>열(컬럼)이 없거나 기록이 안 보여요</strong><br>LeadFlow가 연결된 바로 그 스프레드시트인지 확인하세요. 첫 성공 동기화 시 <code>Leads</code> 탭과 제목 행이 생성됩니다. 기존 탭을 직접 만들었다면 열 제목 행을 삭제하지 말고, 탭 이름을 <code>Leads</code>로 맞추세요.</p>
+<p><strong>이메일 알림이 오지 않아요</strong><br>스크립트 권한 승인 중 이메일 전송 권한을 허용했는지 확인하고 스팸함도 확인하세요. 알림은 웹 앱을 배포한 Google 계정으로 전송됩니다. 필요하면 Apps Script 설정의 스크립트 속성에 <code>OWNER_EMAIL</code>을 추가하고 알림 받을 주소를 값으로 입력한 뒤 다시 동기화하세요.</p>
+</div></section>
+<div class="flex flex-wrap gap-4 mt-8"><a href="./index.html" class="underline">← LeadFlow KR 제품 안내</a><a href="../automation-demo/index.html" class="underline">자동화 데모 보기 →</a></div>
+</main></body></html>
